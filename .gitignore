@@ -1,0 +1,18 @@
+# Code::Blocks
+bin/
+obj/
+*.depend
+*.layout
+*.o
+*.exe
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.user
